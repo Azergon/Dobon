@@ -209,7 +209,7 @@ button db-art,.opponent-avatar db-art,.local-player-avatar db-art{width:100%!imp
 #dobon-main-free-buttons>#rules-btn{top:536px!important;animation-delay:.135s!important}
 #dobon-main-free-buttons>button svg{width:23px!important;height:23px!important;flex-shrink:0!important;color:inherit!important}
 button{cursor:pointer!important;touch-action:manipulation!important;transition:filter .15s,translate .15s!important}
-button:focus-visible,input:focus-visible,textarea:focus-visible,label:has(input:focus-visible){outline:3px solid #57eccf!important;outline-offset:2px!important}
+button:focus-visible,input:focus-visible,textarea:focus-visible,label:has(input:focus-visible):not(#db58-auth label){outline:3px solid #57eccf!important;outline-offset:2px!important}
 @media(hover:hover){button:not(:disabled):hover,#dobon-main-free-buttons>button:hover{filter:brightness(1.12)!important;translate:0 -2px!important}}
 button:not(:disabled):active,#dobon-main-free-buttons>button:active{translate:0 2px!important;filter:brightness(.94)!important}
 @keyframes arrive{from{opacity:0;translate:0 9px}to{opacity:1;translate:0 0}}
@@ -26194,11 +26194,11 @@ html body #dobon-fixed-stage #game-over-modal #winner-text .db56-winner-count{
 #db58-auth h2{color:#f3d9a1;font:900 23px/1.25 nunito,system-ui,sans-serif;margin:3px 0 14px;text-align:center;letter-spacing:.1px}
 #db58-auth #db58-form{display:grid;gap:11px;margin:0}
 #db58-auth label{display:grid;gap:5px;color:#f5e5c7;font-weight:800;font-size:13px;background:transparent!important;outline:none!important;box-shadow:none!important;border:0!important}
-html body #db58-auth label:has(input:focus-visible),html body #db58-auth label:focus-within{outline:none!important;outline-offset:0!important;background:transparent!important;box-shadow:none!important;border:0!important}
-html body #db58-auth input{background:transparent!important;background-color:transparent!important;color:#fff4df!important;border:1px solid #bca27b75!important;border-radius:10px;min-height:44px;padding:11px 13px;font:700 14px/1.2 nunito,system-ui,sans-serif;box-shadow:none!important;outline:none!important;caret-color:#f8d48c}
-html body #db58-auth input::placeholder{color:#d5c6ae9c;font-weight:600}
-html body #db58-auth input:focus,html body #db58-auth input:focus-visible{outline:none!important;border-color:#efcf90!important;box-shadow:0 0 0 1px #e9c3806b,0 0 12px #e7b97015!important}
-html body #db58-auth input:-webkit-autofill{ -webkit-text-fill-color:#fff4df!important;transition:background-color 99999s ease-out 0s}
+ #db58-auth #db58-form label:has(input:focus-visible),#db58-auth #db58-form label:focus-within{outline:none!important;outline-offset:0!important;background:transparent!important;box-shadow:none!important;border:0!important}
+ #db58-auth #db58-form input{background:transparent!important;background-color:transparent!important;color:#fff4df!important;border:1px solid #bca27b75!important;border-radius:10px;min-height:44px;padding:11px 13px;font:700 14px/1.2 nunito,system-ui,sans-serif;box-shadow:none!important;outline:none!important;outline-offset:0!important;caret-color:#f8d48c}
+ #db58-auth #db58-form input::placeholder{color:#d5c6ae9c;font-weight:600}
+ #db58-auth #db58-form input:focus, #db58-auth #db58-form input:focus-visible{outline:none!important;border-color:#efcf90!important;box-shadow:0 0 0 1px #e9c3806b,0 0 12px #e7b97015!important}
+ #db58-auth #db58-form input:-webkit-autofill{ -webkit-text-fill-color:#fff4df!important;transition:background-color 99999s ease-out 0s}
 #db58-auth button.primary{margin-top:5px;min-height:44px;background:linear-gradient(155deg,#ffe6af,#d9ac60 76%,#c09048);color:#241b15;border:1px solid #ffdfa0;border-radius:10px;font:900 14px/1.2 nunito,system-ui,sans-serif;box-shadow:0 3px 0 #805128,0 5px 12px #0006}
 #db58-auth button.primary:active{transform:translateY(2px);box-shadow:0 1px 0 #805128}
 #db58-auth .db58-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;padding-top:5px;border-top:1px solid #bf985c32;margin-top:8px}
