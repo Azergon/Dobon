@@ -568,7 +568,7 @@ customElements.define('db-art',Portrait)
 </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, interactive-widget=overlays-content">
-    <title>DOBON — Neo Shogun V52</title>
+    <title>DOBON — Neo Shogun V60</title>
 
 <style id="layout-and-states">html body #dobon-fixed-stage #dobon-player-profile-modal > .dobon-player-profile-card, html body #dobon-fixed-stage #scoreboard-modal > :first-child, html body #dobon-fixed-stage #scoreboard-modal > .scoreboard-card, html body #dobon-fixed-stage .scoreboard-popup, html body #dobon-fixed-stage .scoreboard-card, html body #dobon-fixed-stage #dobon-global-leaderboard-modal > :first-child, html body #dobon-fixed-stage #leaderboard-modal > :first-child, html body #dobon-fixed-stage .leaderboard-popup, html body #dobon-fixed-stage #deck-config-modal > .guide-content, html body #dobon-fixed-stage #custom-deck-modal > :first-child:not(script):not(style), html body #dobon-fixed-stage #custom-deck-screen > :first-child:not(script):not(style), html body #dobon-fixed-stage .custom-deck-popup, html body #dobon-fixed-stage .custom-deck-modal-content, html body #dobon-fixed-stage #rules-modal > .dobon-rules-popup-card, html body #dobon-fixed-stage #rules-modal > .menu-content.dobon-rules-popup-card, html body #dobon-fixed-stage #multiplayer-menu > .menu-content, html body #dobon-fixed-stage #multiplayer-modal > :first-child:not(script):not(style), html body #dobon-fixed-stage .multiplayer-popup, html body #dobon-fixed-stage #lobby-waiting-room > .menu-content { position: absolute !important; inset: 333px auto auto 189px !important; transform: translate(-50%, -50%) !important; transform-origin: center center !important; width: 356px !important; height: 627px !important; min-width: 356px !important; min-height: 627px !important; max-width: 356px !important; max-height: 627px !important; margin: 0px !important; box-sizing: border-box !important; overflow: hidden !important; border-radius: 18px !important; }@media (max-width: 9999px) {
   html body #dobon-fixed-stage #dobon-player-profile-modal > .dobon-player-profile-card, html body #dobon-fixed-stage #scoreboard-modal > :first-child, html body #dobon-fixed-stage #scoreboard-modal > .scoreboard-card, html body #dobon-fixed-stage .scoreboard-popup, html body #dobon-fixed-stage .scoreboard-card, html body #dobon-fixed-stage #dobon-global-leaderboard-modal > :first-child, html body #dobon-fixed-stage #leaderboard-modal > :first-child, html body #dobon-fixed-stage .leaderboard-popup, html body #dobon-fixed-stage #deck-config-modal > .guide-content, html body #dobon-fixed-stage #custom-deck-modal > :first-child:not(script):not(style), html body #dobon-fixed-stage #custom-deck-screen > :first-child:not(script):not(style), html body #dobon-fixed-stage .custom-deck-popup, html body #dobon-fixed-stage .custom-deck-modal-content, html body #dobon-fixed-stage #rules-modal > .dobon-rules-popup-card, html body #dobon-fixed-stage #rules-modal > .menu-content.dobon-rules-popup-card, html body #dobon-fixed-stage #multiplayer-menu > .menu-content, html body #dobon-fixed-stage #multiplayer-modal > :first-child:not(script):not(style), html body #dobon-fixed-stage .multiplayer-popup, html body #dobon-fixed-stage #lobby-waiting-room > .menu-content { position: absolute !important; inset: 333px auto auto 189px !important; transform: translate(-50%, -50%) !important; width: 356px !important; height: 627px !important; min-width: 356px !important; min-height: 627px !important; max-width: 356px !important; max-height: 627px !important; margin: 0px !important; box-sizing: border-box !important; overflow: hidden !important; border-radius: 18px !important; }
@@ -26168,6 +26168,66 @@ html body #dobon-fixed-stage #game-over-modal #winner-text .db56-winner-count{
 #game-container[data-db59-network] #player-hand .card[aria-disabled=true]{cursor:default}
 #game-container[data-db59-network] #round-points-summary .round-summary-cards{font-size:11px;color:#f8e4ba;align-items:center;justify-content:center;text-align:center}
 </style>
+<style id="db60-auth-style">
+/* Only the Firebase account screen and its top-layer busy dialog change. */
+#db58-auth {
+  width:min(390px,calc(100vw - 28px)); max-height:calc(100dvh - 28px);
+  padding:0; border:1px solid #ba925d; border-radius:21px;
+  background:linear-gradient(165deg,#172330,#0b111c 75%);
+  box-shadow:0 24px 80px #000c,0 0 0 3px #d4ae6e15,inset 0 0 0 1px #fff3d111;
+  color:#f8edd9; overflow:auto; overscroll-behavior:contain; touch-action:pan-y;
+  scrollbar-width:thin; scrollbar-color:#a78652 #0b111c;
+  font:700 14px/1.45 nunito,system-ui,sans-serif;
+}
+#db58-auth::backdrop{background:#050a14c9;backdrop-filter:blur(4px)}
+#db58-auth .db60-auth-hero {
+  position:relative; isolation:isolate; display:grid; place-items:center;
+  height:148px; margin:0; overflow:hidden; padding:16px 12px 25px;
+  background:linear-gradient(180deg,#07101c35 0%,#07101c20 38%,#101924f7 100%),var(--neo41-scene) center 36%/cover no-repeat;
+  border-bottom:1px solid #be94593d;
+}
+#db58-auth .db60-auth-brand {position:relative;display:flex;align-items:center;justify-content:center;gap:12px;filter:drop-shadow(0 5px 8px #000b)}
+#db58-auth .db60-auth-title{font:900 clamp(37px,11vw,49px)/.95 Georgia,serif;letter-spacing:1px;color:#ffe4a3;text-shadow:0 2px #ad743b,0 4px 5px #000;text-align:center}
+#db58-auth .db60-auth-subbrand{display:block;color:#ffebbe;font:800 10px/1.5 nunito,system-ui,sans-serif;letter-spacing:4.5px;margin:6px 0 0;text-align:center;text-shadow:0 2px 6px #000}
+#db58-auth .db60-auth-seal{width:42px;height:42px;border:1px solid #ecc27d;box-shadow:0 0 0 2px #30151c,0 4px 12px #0008,inset 0 0 0 2px #d8a25840;background:radial-gradient(circle at 35% 20%,#b8392d,#7c1119 60%,#360909);color:#ffe0a2;display:grid;place-items:center;border-radius:50%;font:700 28px/1 Georgia,serif;text-shadow:0 2px #6c301a}
+#db58-auth .db60-auth-body{padding:9px 24px 20px}
+#db58-auth h2{color:#f3d9a1;font:900 23px/1.25 nunito,system-ui,sans-serif;margin:3px 0 14px;text-align:center;letter-spacing:.1px}
+#db58-auth #db58-form{display:grid;gap:11px;margin:0}
+#db58-auth label{display:grid;gap:5px;color:#f5e5c7;font-weight:800;font-size:13px;background:transparent!important;outline:none!important;box-shadow:none!important;border:0!important}
+html body #db58-auth label:has(input:focus-visible),html body #db58-auth label:focus-within{outline:none!important;outline-offset:0!important;background:transparent!important;box-shadow:none!important;border:0!important}
+html body #db58-auth input{background:transparent!important;background-color:transparent!important;color:#fff4df!important;border:1px solid #bca27b75!important;border-radius:10px;min-height:44px;padding:11px 13px;font:700 14px/1.2 nunito,system-ui,sans-serif;box-shadow:none!important;outline:none!important;caret-color:#f8d48c}
+html body #db58-auth input::placeholder{color:#d5c6ae9c;font-weight:600}
+html body #db58-auth input:focus,html body #db58-auth input:focus-visible{outline:none!important;border-color:#efcf90!important;box-shadow:0 0 0 1px #e9c3806b,0 0 12px #e7b97015!important}
+html body #db58-auth input:-webkit-autofill{ -webkit-text-fill-color:#fff4df!important;transition:background-color 99999s ease-out 0s}
+#db58-auth button.primary{margin-top:5px;min-height:44px;background:linear-gradient(155deg,#ffe6af,#d9ac60 76%,#c09048);color:#241b15;border:1px solid #ffdfa0;border-radius:10px;font:900 14px/1.2 nunito,system-ui,sans-serif;box-shadow:0 3px 0 #805128,0 5px 12px #0006}
+#db58-auth button.primary:active{transform:translateY(2px);box-shadow:0 1px 0 #805128}
+#db58-auth .db58-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;padding-top:5px;border-top:1px solid #bf985c32;margin-top:8px}
+#db58-auth .db58-links button{font:800 12px/1.2 nunito,system-ui,sans-serif;color:#f3dba7;min-height:38px;padding:6px 2px;background:transparent;border:0;box-shadow:none}
+#db58-auth .db58-links button:hover{text-decoration:underline;text-underline-offset:3px}
+#db58-auth #db58-resend{flex:1 0 100%;text-align:center}
+#db58-auth #db58-auth-status{min-height:21px;margin:12px 0 3px;text-align:center;display:grid;place-items:center;padding:0 4px;font:700 12px/1.45 nunito,system-ui,sans-serif;color:#f9dfae}
+#db58-auth #db58-auth-status[data-kind=error]{color:#ffaaa2}
+#db58-auth #db58-auth-status[data-kind=success]{color:#bce8bd}
+#db58-auth #db58-form p{font-size:11px;text-align:center;color:#c5b9a2;margin:0}
+#db58-auth-loading{
+  position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);margin:0;
+  width:min(258px,calc(100vw - 42px));max-width:100%;padding:23px 20px 19px;
+  background:#101824e8;color:#fae3b2;border:1px solid #c39b60;border-radius:18px;
+  box-shadow:0 18px 68px #000c,inset 0 0 0 2px #d1a2691a;
+  font:800 14px/1.5 nunito,system-ui,sans-serif;text-align:center;outline:none;
+}
+#db58-auth-loading::backdrop{background:#000b;backdrop-filter:blur(3px)}
+#db58-auth-loading .db60-gears{position:relative;width:100px;height:72px;margin:0 auto 15px;color:#edc783;filter:drop-shadow(0 3px 7px #0009)}
+#db58-auth-loading .db60-gear{position:absolute;display:grid;place-items:center;line-height:1;font-family:Arial,sans-serif;transform-origin:center}
+#db58-auth-loading .db60-gear-big{font-size:56px;width:62px;height:62px;left:2px;top:8px;animation:db60-spin 2.4s linear infinite}
+#db58-auth-loading .db60-gear-small{font-size:37px;width:42px;height:42px;left:56px;top:0;color:#ffe2ab;animation:db60-spin 1.6s linear infinite reverse}
+#db58-auth-loading .db60-loading-message{margin:0;color:#fae3b2;text-align:center;overflow-wrap:anywhere}
+@keyframes db60-spin{to{transform:rotate(360deg)}}
+@media(max-height:650px){#db58-auth .db60-auth-hero{height:113px;padding:10px 8px 14px}#db58-auth .db60-auth-body{padding:9px 19px 13px}#db58-auth #db58-form{gap:8px}}
+@media(max-width:350px){#db58-auth .db60-auth-body{padding-inline:15px}#db58-auth .db58-links{gap:3px 8px}}
+@media(prefers-reduced-motion:reduce){#db58-auth-loading .db60-gear{animation:none}}
+</style>
+
 <script id="db58-account-runtime">
 (()=>{'use strict';
 const endpoint='https://script.google.com/macros/s/AKfycbzc8_aqZh31Ha7IlG04ubsZkUC90dUyv7lWRqwDTj76M-5iN6oncT0UQ8hPtUMiIDpArQ/exec'; // replace only after verified v2 test deployment
@@ -26175,6 +26235,10 @@ if(location.origin!=='https://azergon.github.io')return;
 const $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const storageKey='dobon-v58-account-session';let session=null,ready=false,refreshing=null,inProgress=false,view='login',paneView='',lobby=null,poll=null,history=null,network=null,selected=new Set(),networkBusy=false;
 const auth=document.createElement('dialog');auth.id='db58-auth';auth.setAttribute('aria-label','Compte DOBON');document.body.append(auth);
+const authLoading=document.createElement('dialog');authLoading.id='db58-auth-loading';authLoading.setAttribute('aria-label','Chargement');authLoading.innerHTML='<div class="db60-gears" aria-hidden="true"><span class="db60-gear db60-gear-big">⚙</span><span class="db60-gear db60-gear-small">⚙</span></div><p class="db60-loading-message" role="status" aria-live="polite"></p>';document.body.append(authLoading);
+authLoading.addEventListener('cancel',e=>e.preventDefault());
+function showAuthLoading(text){authLoading.querySelector('.db60-loading-message').textContent=text;auth.setAttribute('aria-busy','true');if(!authLoading.open)authLoading.showModal();}
+function hideAuthLoading(){auth.removeAttribute('aria-busy');if(authLoading.open)authLoading.close();}
 const pane=document.createElement('dialog');pane.id='db58-pane';pane.setAttribute('aria-label','DOBON en ligne');document.body.append(pane);
 const msgs={AUTH_FAILED:'Identifiant ou mot de passe incorrect.',EMAIL_UNVERIFIED:'Vérifiez votre e-mail, puis reconnectez-vous.',INVALID_USERNAME:'Pseudo : 3 à 20 lettres, chiffres, points, tirets ou underscores.',INVALID_EMAIL:'Adresse e-mail invalide.',PASSWORD_POLICY:'Mot de passe : 12 caractères minimum.',USERNAME_UNAVAILABLE:'Ce pseudo est déjà pris.',REGISTRATION_FAILED:'Inscription impossible. Réessayez ou connectez-vous.',RETRY_LATER:'Patientez quelques instants avant de réessayer.',LOBBY_FULL:'Le salon est complet.',ALREADY_IN_LOBBY:'Vous êtes déjà dans un salon.',LOBBY_UNAVAILABLE:'Ce salon n’est plus disponible.',NOT_MEMBER:'Vous ne faites pas partie de ce salon.',BUSY:'Serveur occupé, réessayez.',NOT_READY:'Tous les joueurs doivent être prêts.',INVALID_MOVE:'Ce coup n’est pas autorisé.',VERSION_CONFLICT:'La partie a changé, réessayez.',MISSING_CONFIGURATION:'Service de comptes en attente de configuration.',INVALID_OR_STORAGE_ERROR:'Le serveur ne peut pas traiter la requête.'};
 function message(r){return msgs[r?.error]||'Connexion indisponible. Réessayez.'}
@@ -26183,10 +26247,26 @@ function saveSession(r){session={id_token:r.id_token,refresh_token:r.refresh_tok
 async function refresh(){if(!session?.refresh_token)return false;if(refreshing)return refreshing;refreshing=(async()=>{const r=await requestRaw({op:'auth_refresh',refresh_token:session.refresh_token});if(r.ok){saveSession(r);return true;}return false})();try{return await refreshing}finally{refreshing=null}}
 async function call(op,fields={}){if(!session)return {ok:false,error:'AUTH_FAILED'};if(Date.now()>session.expires&&!await refresh())return {ok:false,error:'AUTH_FAILED'};return requestRaw({op,...fields,id_token:session.id_token,player_id:session.profile.player_id});}
 function gate(){const stage=$('dobon-first-launch-modal');if(stage){stage.classList.add('hidden');stage.setAttribute('aria-hidden','true')}if(!auth.open)auth.showModal();}
-function renderAuth(){auth.innerHTML='<div class="db58-logo">♠ ♥</div><h2>'+({login:'Connexion',register:'Créer un compte',reset:'Mot de passe oublié'}[view])+'</h2><p style="text-align:center">DOBON · NEO SHOGUN</p><form id="db58-form"><label>Pseudo<input name="username" required minlength="3" maxlength="20" autocomplete="username" placeholder="Votre nom de joueur"></label>'+(view==='register'?'<label>E-mail de récupération<input name="email" type="email" required maxlength="254" autocomplete="email"></label>':'')+(view!=='reset'?'<label>Mot de passe<input name="password" type="password" required maxlength="128" '+(view==='register'?'minlength="12" autocomplete="new-password"':'autocomplete="current-password"')+'></label>':'')+(view==='register'?'<label>Confirmer le mot de passe<input name="confirm" type="password" required minlength="12" maxlength="128" autocomplete="new-password"></label><p>Votre adresse est privée. Le compte sauvegarde vos parties et votre progression locale, non certifiée.</p>':'')+'<button class="primary" type="submit">'+({login:'Se connecter',register:'Créer mon compte',reset:'Envoyer le lien de récupération'}[view])+'</button></form><div role="status" id="db58-auth-status"></div><div class="db58-links">'+(view==='login'?'<button data-nav="register">Créer un compte</button><button data-nav="reset">Mot de passe oublié ?</button><button id="db58-resend" hidden>Renvoyer le lien de vérification</button>':'<button data-nav="login">← Connexion</button>')+'</div>';gate();auth.querySelector('input')?.focus();}
-function authStatus(s){const o=$('db58-auth-status');if(o)o.textContent=s;}
+function renderAuth(){auth.innerHTML='<header class="db60-auth-hero"><div class="db60-auth-brand" aria-label="DOBON NEO SHOGUN"><div class="db60-auth-title">DOBON<span class="db60-auth-subbrand">NEO SHOGUN</span></div><span class="db60-auth-seal" aria-hidden="true">将</span></div></header><div class="db60-auth-body"><h2>'+({login:'Connexion',register:'Créer un compte',reset:'Mot de passe oublié'}[view])+'</h2><form id="db58-form"><label>Pseudo<input name="username" required minlength="3" maxlength="20" autocomplete="username" placeholder="Votre nom de joueur"></label>'+(view==='register'?'<label>E-mail de récupération<input name="email" type="email" required maxlength="254" autocomplete="email"></label>':'')+(view!=='reset'?'<label>Mot de passe<input name="password" type="password" required maxlength="128" '+(view==='register'?'minlength="12" autocomplete="new-password"':'autocomplete="current-password"')+'></label>':'')+(view==='register'?'<label>Confirmer le mot de passe<input name="confirm" type="password" required minlength="12" maxlength="128" autocomplete="new-password"></label><p>Votre adresse est privée. Le compte sauvegarde vos parties et votre progression locale, non certifiée.</p>':'')+'<button class="primary" type="submit">'+({login:'Se connecter',register:'Créer mon compte',reset:'Envoyer le lien de récupération'}[view])+'</button></form><div role="status" id="db58-auth-status"></div><div class="db58-links">'+(view==='login'?'<button data-nav="register">Créer un compte</button><button data-nav="reset">Mot de passe oublié ?</button><button id="db58-resend" hidden>Renvoyer le lien de vérification</button>':'<button data-nav="login">← Connexion</button>')+'</div></div>';gate();if(!authLoading.open)auth.querySelector('input')?.focus();}
+function authStatus(s,kind='info'){const o=$('db58-auth-status');if(o){o.textContent=s;o.dataset.kind=kind;}}
 async function applyAccount(r){saveSession(r);const p=r.profile;try{localStorage.setItem('dobon_player_id_v1',p.player_id);localStorage.setItem('dobon_user_name_v1',p.pseudo);localStorage.setItem('dobon_profile_initialized_v1','1');localStorage.setItem('dobon-cloud-v57:'+p.player_id+':consent','yes');}catch{}const data=await call('profile_get');if(data.ok){history=data;restoreLocal(data,p.player_id)}ready=true;auth.close();window.dobonIdentity?.sync?.();window.dobonProgression?.renderProfile?.();window.dobonCloud?.syncNow?.();}
-async function submitAuth(resend=false){if(inProgress)return;const f=$('db58-form'),fd=new FormData(f);if(view==='register'&&fd.get('password')!==fd.get('confirm')){authStatus('Les mots de passe ne correspondent pas.');return}inProgress=true;f.querySelector('button').disabled=true;authStatus('Connexion au serveur…');let r=await requestRaw({op:'auth_'+view,username:fd.get('username'),email:fd.get('email')||undefined,password:fd.get('password')||undefined,resend});inProgress=false;f.querySelector('button').disabled=false;if(view==='login'&&r.ok){f.reset();await applyAccount(r);return}if(view==='register'&&r.ok){f.reset();view='login';renderAuth();authStatus(r.email_sent?'Compte créé. Confirmez votre adresse avec le lien reçu par e-mail.':'Compte créé. Connectez-vous, puis renvoyez le lien de vérification.');return}if(view==='reset'&&r.ok){f.reset();view='login';renderAuth();authStatus('Si le compte existe, un lien de réinitialisation a été envoyé.');return}if(r.error==='EMAIL_UNVERIFIED')$('db58-resend')?.removeAttribute('hidden');authStatus(message(r));}
+async function submitAuth(resend=false){
+ if(inProgress)return;
+ const f=$('db58-form'),fd=new FormData(f);
+ if(view==='register'&&fd.get('password')!==fd.get('confirm')){authStatus('Les mots de passe ne correspondent pas.','error');return}
+ inProgress=true;const submit=f.querySelector('button');submit.disabled=true;
+ const pending=resend?'Envoi du lien de vérification…':({login:'Connexion au serveur…',register:'Création du compte…',reset:'Envoi du lien de récupération…'}[view]);
+ authStatus(pending);showAuthLoading(pending);
+ try{
+  const r=await requestRaw({op:'auth_'+view,username:fd.get('username'),email:fd.get('email')||undefined,password:fd.get('password')||undefined,resend});
+  if(view==='login'&&r.ok){showAuthLoading('Chargement du profil…');authStatus('Chargement du profil…');f.reset();await applyAccount(r);return}
+  if(view==='register'&&r.ok){f.reset();view='login';renderAuth();authStatus(r.email_sent?'Compte créé. Confirmez votre adresse avec le lien reçu par e-mail.':'Compte créé. Connectez-vous, puis renvoyez le lien de vérification.','success');return}
+  if(view==='reset'&&r.ok){f.reset();view='login';renderAuth();authStatus('Si le compte existe, un lien de réinitialisation a été envoyé.','success');return}
+  if(r.error==='EMAIL_UNVERIFIED')$('db58-resend')?.removeAttribute('hidden');
+  authStatus(message(r),'error');
+ }catch(e){authStatus('Connexion indisponible. Réessayez.','error');}
+ finally{inProgress=false;submit.disabled=false;hideAuthLoading();}
+}
 auth.addEventListener('cancel',e=>e.preventDefault());auth.addEventListener('submit',e=>{e.preventDefault();submitAuth()});auth.addEventListener('click',e=>{if(inProgress)return;const b=e.target.closest('button');if(b?.dataset.nav){view=b.dataset.nav;renderAuth()}else if(b?.id==='db58-resend')submitAuth(true)});
 function restoreLocal(data,pid){try{const stats=data.stats?.find(x=>x.stat_scope==='LOCAL_UNVERIFIED')||{},pr=data.local_progression||{},map={cardsPlayed:'cards_played',ultimatePlayed:'ultimate_cards_played',dobonMade:'dobon_made',dobonMissed:'dobon_missed',dobonReceived:'dobon_received',roundsWon:'rounds_won',matchesPlayed:'matches_completed',matchesWon:'matches_won'};const p=window.dobonProgression?.getProfile?.();if(p){p.xp=Math.max(Number(p.xp)||0,Number(pr.xp)||0);p.level=Math.max(Number(p.level)||1,Math.min(5,Number(pr.level)||1));p.completedMissions=[...new Set([...(p.completedMissions||[]),...(Array.isArray(pr.missions)?pr.missions:[])])];p.stats=p.stats||{};for(const [k,v] of Object.entries(map))p.stats[k]=Math.max(Number(p.stats[k])||0,Number(stats[v])||0);const db=JSON.parse(localStorage.getItem('dobon_progression_v1')||'{}');db.players=db.players||{};db.players[pid]=p;localStorage.setItem('dobon_progression_v1',JSON.stringify(db))}if(pr.achievements){const a=JSON.parse(localStorage.getItem('dobon_achievements_v1')||'{}');a.players=a.players||{};const old=a.players[pid]||{};a.players[pid]={...old,unlocked:[...new Set([...(old.unlocked||[]),...(pr.achievements.ids||[])])],counters:{...(pr.achievements.counters||{}),...(old.counters||{})},flags:old.flags||{},collectedAt:{...(pr.achievements.collected_at||{}),...(old.collectedAt||{})}};localStorage.setItem('dobon_achievements_v1',JSON.stringify(a))}}catch{}}
 function stopPoll(){clearInterval(poll);poll=null}function showPane(title,body){pane.innerHTML='<button class="close" data-action="close" aria-label="Fermer">×</button><h2>'+esc(title)+'</h2>'+body+'<p role="status" id="db58-pane-status"></p>';if(!pane.open)pane.showModal()}
@@ -26363,7 +26443,17 @@ window.dobonAccount={getSession:()=>ready?session:null,call,refresh,openProfile:
 function install(){const old=$('dobon-first-launch-modal');if(old){old.classList.add('hidden');old.setAttribute('aria-hidden','true')}const settings=$('sh30-settings')?.querySelector('article');if(settings&&!$('db58-account-button')){const b=document.createElement('button');b.id='db58-account-button';b.textContent='Mon compte · Historique';b.onclick=()=>loadHistory();settings.append(b)}const enroll=$('db57-enroll');if(enroll)enroll.hidden=true;}
 // Network lobby replaces the prior single-device demo only on the hosted version.
 window.addEventListener('click',e=>{if(e.target.closest?.('#multiplayer-btn')){e.preventDefault();e.stopImmediatePropagation();if(session)openLobbies();else renderAuth()}},true);
-async function boot(){install();setInterval(install,1000);let saved;try{saved=JSON.parse(sessionStorage.getItem(storageKey)||'null')}catch{}if(saved?.refresh_token){session=saved;gate();auth.innerHTML='<h2>Connexion…</h2><p>Vérification du compte.</p>';if(await refresh()){await applyAccount(session);return}session=null;sessionStorage.removeItem(storageKey)}renderAuth()}
+async function boot(){
+ install();setInterval(install,1000);let saved;
+ try{saved=JSON.parse(sessionStorage.getItem(storageKey)||'null')}catch{}
+ if(saved?.refresh_token){
+  session=saved;inProgress=true;view='login';renderAuth();authStatus('Vérification du compte…');showAuthLoading('Vérification du compte…');
+  try{if(await refresh()){showAuthLoading('Chargement du profil…');await applyAccount(session);return}}catch(e){}
+  finally{inProgress=false;hideAuthLoading();}
+  session=null;sessionStorage.removeItem(storageKey);
+ }
+ renderAuth();
+}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
 </script>
