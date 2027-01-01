@@ -24848,7 +24848,7 @@ dialog:is(#sh-daily-dialog,#sh15-dojo,#sh18-collection,#sh30-settings) button[ar
   const family=c=>({red:'heart',blue:'spade',green:'diamond',yellow:'club',heart:'heart',spade:'spade',diamond:'diamond',club:'club'}[c]||'');
   // The actual Web App deployment URL is inserted here after Google Apps Script is deployed.
   // No Google Sheets IDs, private token or secret belong in this public configuration.
-  const APPS_SCRIPT_WEB_APP_URL=''; // Set only to the verified DOBON /exec URL after deployment.
+  const APPS_SCRIPT_WEB_APP_URL='https://script.google.com/macros/s/AKfycbzc8_aqZh31Ha7IlG04ubsZkUC90dUyv7lWRqwDTj76M-5iN6oncT0UQ8hPtUMiIDpArQ/exec'; // DOBON public Web App endpoint; never store secret credentials here.
   const GITHUB_ORIGIN='https://azergon.github.io';
   const nativeRpc=()=>typeof google!=='undefined'&&!!google.script?.run;
   const webAppUrl=()=>location.origin===GITHUB_ORIGIN&&/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(APPS_SCRIPT_WEB_APP_URL)?APPS_SCRIPT_WEB_APP_URL:'';
