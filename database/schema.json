@@ -294,6 +294,15 @@
       "created_at",
       "reviewed_at",
       "resolved_at"
+    ],
+    "account_auth": [
+      "player_id",
+      "firebase_uid",
+      "username",
+      "username_normalized",
+      "recovery_email",
+      "created_at",
+      "updated_at"
     ]
   },
   "GAMES": {
